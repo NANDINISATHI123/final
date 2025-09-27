@@ -1,0 +1,9 @@
+[build]
+  # This tells Netlify to publish files directly from the project root.
+  publish = "."
+
+# This rule fixes 404 "Page Not Found" errors for single-page applications.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
